@@ -241,3 +241,9 @@ footer p{color:var(--gray);font-size:13.5px}
   body{font-size:16px}
   footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
 }
+
+.nb-body p{color:var(--gray);font-size:15px;max-width:720px;margin-bottom:14px}
+.kick-gap{margin-top:30px;display:block}
+.nb-body .sitemap-embed{border:0;border-radius:16px;margin-top:20px}
+.nb-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:768px){.nb-list{grid-template-columns:1fr}}
